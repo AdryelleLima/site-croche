@@ -1,0 +1,338 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f2e1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #556B2F;
+    color: white;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.navbar-right svg {
+    margin-left: 20px;
+}
+
+.content-area {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.banner {
+    background-image: url('https://via.placeholder.com/1200x300/3b453e/f7f2e1?text=Amigos+do+Crochê');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2.5em;
+    font-weight: 700;
+    margin: 0 50px;
+    border-radius: 10px;
+}
+
+.secondary-nav {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.nav-button {
+    background-color: #f6e6d1;
+    color: #3b453e;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover, .nav-button.active {
+    background-color: #e8d0b2;
+}
+
+.products-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.product-item {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    text-align: left;
+    padding: 15px;
+}
+
+.product-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-item p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.product-item .price {
+    font-weight: bold;
+    color: #3b453e;
+}
+
+.navbar-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.navbar-right svg {
+    margin-left: 20px;
+}
+
+.content-area {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.banner {
+    background-color: #556B2F;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFDD0;
+    font-size: 2.5em;
+    font-weight: 700;
+    margin: 0 50px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+.banner-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+}
+
+/* Estilos específicos para a página de Perfil */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.profile-info-card {
+    background-color: #f6e6d1;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    width: 100%;
+}
+
+.profile-picture {
+    width: 200px;
+    height: 200px;
+    background-color: #d1b199;
+    border-radius: 50%;
+    /* Adiciona a imagem de perfil aqui, se houver */
+    /* background-image: url('caminho/para/sua/imagem.jpg'); */
+    /* background-size: cover; */
+}
+
+.user-details {
+    text-align: left;
+    color: #556B2F;
+}
+
+.user-name {
+    font-family: 'Playfair Display', serif;
+    margin: 0 0 10px 0;
+    font-size: 1.8em;
+}
+
+.user-details p {
+    margin: 5px 0;
+}
+
+.btn-address {
+    background-color: #FFDAB9;
+    color: #556B2F;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn-address:hover {
+    background-color: #e6c89c;
+}
+
+.profile-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.action-button {
+    background-color: #FFDAB9;
+    color: #556B2F;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.action-button:hover {
+    background-color: #e6c89c;
+}
+/* Estilos para a página da Cesta */
+
+.cart-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px 50px;
+    flex-wrap: wrap;
+}
+
+.cart-items {
+    background-color: #f6e6d1;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e8d0b2;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.item-details {
+    text-align: left;
+}
+
+.item-name {
+    font-weight: bold;
+    color: #556B2F;
+    margin: 0 0 5px 0;
+}
+
+.item-price {
+    color: #556B2F;
+    margin: 0;
+}
+
+.cart-summary {
+    background-color: #f6e6d1;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: left;
+}
+
+.summary-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    color: #556B2F;
+    margin-top: 0;
+    border-bottom: 1px solid #d1b199;
+    padding-bottom: 10px;
+}
+
+.total-price {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.summary-details p {
+    margin: 10px 0;
+    font-size: 1em;
+    color: #556B2F;
+}
+
+.summary-details .value {
+    font-weight: bold;
+    float: right;
+}
+
+.delivery-time, .payment-method {
+    font-weight: bold;
+}
+
+.summary-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.action-button {
+    background-color: #FFDAB9;
+    color: #556B2F;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.action-button:hover {
+    background-color: #e6c89c;
+}
