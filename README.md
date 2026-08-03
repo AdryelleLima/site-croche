@@ -7,8 +7,8 @@ O **Amigos do Crochê** é um projeto de frontend desenvolvido como parte de uma
 ## 👥 Desenvolvedores
 
 Projeto desenvolvido em dupla por:
-- **[H. Adryelle]** - [*https://www.linkedin.com/in/hayanne-adryelle-lima-do-amaral-761382215/* / *https://github.com/AdryelleLima*]
-- **[Julia]** - [*https://github.com/JuliaLimaB007*]
+- **[H_Adryelle]** - [*(https://www.linkedin.com/in/hayanne-adryelle-lima-do-amaral-761382215/)* / *(https://github.com/AdryelleLima)*]
+- **[Julia]** - [*(https://github.com/JuliaLimaB007)*]
 
 ---
 
