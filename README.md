@@ -1,6 +1,10 @@
 # 🧶 Amigos do Crochê
 
-O **Amigos do Crochê** é um projeto de frontend desenvolvido como parte de uma atividade prática do curso **Jovem Programador (SENAC)**. O objetivo do projeto é simular uma plataforma marketplace e vitrine digital voltada para artesãos, facilitando a divulgação e comercialização de peças artesanais em crochê e tricô (como amigurumis, jogos de banheiro, descansos de copo e peças decorativas).
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge)
+
+O **Amigos do Crochê** é um projeto de frontend desenvolvido em dupla como parte de uma atividade prática do curso **Jovem Programador (SENAC)**. O objetivo da aplicação é simular um marketplace e vitrine digital focada na valorização do trabalho artesanal, permitindo a divulgação e comercialização de peças em crochê e tricô (como amigurumis, kits de banheiro e itens decorativos).
 
 ---
 
@@ -12,32 +16,34 @@ Projeto desenvolvido em dupla por:
 
 ---
 
-## 📌 Páginas do Projeto
+## 📌 Páginas da Aplicação
 
-O site é composto pelas seguintes páginas:
-
-1. **Início (`index.html`)**: Vitrine principal com banner destacando o projeto, navegação por categorias e exibição dos produtos artesanais em destaque com fotos e preços.
-2. **Perfil do Usuário (`perfil.html`)**: Área dedicada aos dados do cliente/artesão, exibindo informações de contato, endereço e botões de atalho (histórico de pedidos, favoritos, formas de pagamento, etc.).
-3. **Cesta de Compras (`cesta.html`)**: Tela do carrinho/cesta de compras, detalhando os itens selecionados, resumo de valores (subtotal + frete), estimativa de entrega e botões para alteração de pagamento e finalização do pedido.
+- 🏠 **Início (`index.html`)**: Vitrine principal com banner de apresentação, barra de navegação por categorias e grade de produtos em destaque com preços e descrições.
+- 👤 **Perfil do Usuário (`perfil.html`)**: Painel do cliente/artesão contendo dados cadastrais (contato, e-mail, endereço) e botões para gerenciamento de pedidos, favoritos e formas de pagamento.
+- 🛒 **Cesta de Compras (`cesta.html`)**: Carrinho de compras com listagem detalhada dos itens selecionados, resumo do pedido (subtotal, frete, prazo de entrega), seleção de pagamento e botão de finalização.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Tecnologias & Conceitos Aplicados
 
-- **HTML5**: Estruturação semântica de todas as páginas.
-- **CSS3**: Estilização personalizada, layout responsivo (Flexbox), tipografia com Google Fonts (`Roboto`, `Playfair Display`, `Poppins`) e paleta de cores temática em tons terrosos e oliva (`#556B2F`, `#f7f2e1`, `#FFDAB9`).
-- **Icons**: SVG do Bootstrap Icons para busca.
+- **HTML5 Semântico**: Estruturação acessível e bem dividida com tags semânticas (`<header>`, `<nav>`, `<main>`, `<section>`).
+- **CSS3 Moderno**: 
+  - Layouts flexíveis construídos com **Flexbox**.
+  - Paleta de cores temática e harmoniosa inspirada em tons terrosos e oliva (`#556B2F`, `#f7f2e1`, `#FFDAB9`).
+  - Tipografia personalizada integrada via **Google Fonts** (`Roboto`, `Playfair Display`, `Poppins`).
+  - Efeitos interativos com estados `:hover` e transições suaves em botões e navegação.
+- **Vetorização**: Ícones escaláveis SVG do **Bootstrap Icons**.
 
 ---
 
-## 📁 Estrutura de Arquivos
+## 📁 Estrutura do Projeto
 
 ```text
 amigos-do-croche/
-├── index.html            # Página inicial (vitrine)
-├── perfil.html           # Página de perfil do usuário
-├── cesta.html            # Página do carrinho / cesta de compras
-├── style.css             # Arquivo CSS unificado com os estilos da aplicação
+├── index.html            # Vitrine principal do marketplace
+├── perfil.html           # Página de perfil e configurações do usuário
+├── cesta.html            # Carrinho/cesta de compras com resumo de valores
+├── style.css             # Folha de estilo unificada com o design system do site
 └── README.md             # Documentação do repositório
 ```
 
@@ -45,7 +51,12 @@ amigos-do-croche/
 
 ## 🚀 Como Executar o Projeto
 
-1. Clone este repositório para sua máquina local:
+### Pré-requisitos
+- Um navegador web atualizado (Google Chrome, Firefox, Edge, etc.).
+- VS Code (opcional, com a extensão *Live Server* para melhor experiência).
+
+### Passos
+1. Clone este repositório para a sua máquina:
    ```bash
    git clone https://github.com/seu-usuario/amigos-do-croche.git
    ```
@@ -53,10 +64,10 @@ amigos-do-croche/
    ```bash
    cd amigos-do-croche
    ```
-3. Abra o arquivo `index.html` em qualquer navegador web (ou utilize a extensão *Live Server* no VS Code).
+3. Abra o arquivo `index.html` diretamente no seu navegador ou inicie via **Live Server** no VS Code.
 
 ---
 
 ## 🎓 Sobre o Curso
 
-Projeto desenvolvido no âmbito do programa **Jovem Programador - SENAC**, com o objetivo de aplicar conceitos fundamentais de desenvolvimento web frontend (HTML5 e CSS3).
+Projeto desenvolvido no âmbito do programa **Jovem Programador - SENAC**, focado no aprendizado colaborativo e na aplicação prática de desenvolvimento web frontend com HTML5 e CSS3.
